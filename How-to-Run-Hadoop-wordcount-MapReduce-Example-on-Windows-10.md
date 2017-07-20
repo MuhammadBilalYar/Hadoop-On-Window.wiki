@@ -56,3 +56,4 @@ To Delete directory from HDFS directory
 ```
 hadoop fs -rm -r /iutput_dir
 ```
+![comm](https://github.com/MuhammadBilalYar/HADOOP-INSTALLATION-ON-WINDOW-10/blob/master/img/MapReduce/command.PNG)

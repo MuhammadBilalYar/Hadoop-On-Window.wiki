@@ -75,3 +75,22 @@ These softwares should be prepared to install Hadoop 2.8.0 on window 10 64bit
 
 ![java path](https://github.com/MuhammadBilalYar/HADOOP-INSTALLATION-ON-WINDOW-10/blob/master/img/java%20path%20setup.png)
 
+## Hadoop Configuration
+1. Dowload file Hadoop Configuration.zip (Link: https://github.com/MuhammadBilalYar/HADOOP-INSTALLATION-ON-WINDOW-10/blob/master/Hadoop%20Configuration.zip) 
+1. Delete file bin on C:\Hadoop-2.8.0\bin, replaced by file bin on file just download (from Hadoop Configuration.zip).
+1. Open cmd and typing command **"hdfs namenode –format"** . You will see 
+![hdfs namenode –format](https://github.com/MuhammadBilalYar/HADOOP-INSTALLATION-ON-WINDOW-10/blob/master/img/hdfs%20namenode%20%E2%80%93format.PNG)
+## Testing
+1. Open cmd and change directory to "C:\Hadoop-2.8.0\sbin" and type **"start-all.cmd"** to start apache.
+![start all](https://github.com/MuhammadBilalYar/HADOOP-INSTALLATION-ON-WINDOW-10/blob/master/img/start-all.PNG)
+1. Make sure these apps are running 
+* Hadoop Namenode
+* Hadoop datanode
+* YARN Resourc Manager
+* YARN Node Manager
+![hadoop nodes](https://github.com/MuhammadBilalYar/HADOOP-INSTALLATION-ON-WINDOW-10/blob/master/img/nodes.PNG)
+3. Open:  http://localhost:8088
+![cluster](https://github.com/MuhammadBilalYar/HADOOP-INSTALLATION-ON-WINDOW-10/blob/master/img/hadoop%20cluster.PNG)
+4. Open:  http://localhost:50070
+![hdfs](https://github.com/MuhammadBilalYar/HADOOP-INSTALLATION-ON-WINDOW-10/blob/master/img/hdfs.PNG)
+# Congratulations, Hadoop installed.

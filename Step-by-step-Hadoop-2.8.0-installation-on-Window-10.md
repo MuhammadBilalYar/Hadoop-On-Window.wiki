@@ -6,12 +6,17 @@ These softwares should be prepared to install Hadoop 2.8.0 on window 10 64bit
 
 ## Set up
 1. Check either Java 1.8.0 is already installed on your system or not, use **"Javac -version"** to check. 
+![java version](https://github.com/MuhammadBilalYar/HADOOP-INSTALLATION-ON-WINDOW-10/blob/master/img/How%20to%20check%20java%20version.png)
 1. If Java is not installed on your system then first install java under **"C:\JAVA"**
+![Java setup](https://github.com/MuhammadBilalYar/HADOOP-INSTALLATION-ON-WINDOW-10/blob/master/img/Java.png)
 1. Extract file Hadoop 2.8.0.tar.gz or Hadoop-2.8.0.zip and place under **"C:\Hadoop-2.8.0"**.
+![hadoop](https://github.com/MuhammadBilalYar/HADOOP-INSTALLATION-ON-WINDOW-10/blob/master/img/Hadoop-2.8.0.png)
 1. Set the path HADOOP_HOME Environment variable on windows 10(see Step 1,2,3 and 4 below).
+![hadoop](https://github.com/MuhammadBilalYar/HADOOP-INSTALLATION-ON-WINDOW-10/blob/master/img/Hadoop%20Path.png)
 1. Set the path JAVA_HOME Environment variable on windows 10(see Step 1,2,3 and 4 below).
-1. Next we set the Hadoop bin directory path.
-1. Next we set the JAVA bin directory path.
+![java](https://github.com/MuhammadBilalYar/HADOOP-INSTALLATION-ON-WINDOW-10/blob/master/img/Java%20Path.png)
+1. Next we set the Hadoop bin directory path and JAVA bin directory path.
+![bin](https://github.com/MuhammadBilalYar/HADOOP-INSTALLATION-ON-WINDOW-10/blob/master/img/bin%20directory%20path.png)
 
 ## Configuration
 1. Edit file **C:/Hadoop-2.8.0/etc/hadoop/core-site.xml**, paste below xml paragraph and save this file.

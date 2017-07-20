@@ -40,6 +40,7 @@ These softwares should be prepared to install Hadoop 2.8.0 on window 10 64bit
 3. Create folder **"data"** under **"C:\Hadoop-2.8.0"**
 * Create folder  **"datanode"** under **"C:\Hadoop-2.8.0\data"**
 * Create folder  **"namenode"** under **"C:\Hadoop-2.8.0\data"**
+![data](https://github.com/MuhammadBilalYar/HADOOP-INSTALLATION-ON-WINDOW-10/blob/master/img/data.PNG)
 4. Edit file  **C:\Hadoop-2.8.0/etc/hadoop/hdfs-site.xml**, paste below xml paragraph and save this file.
 ```
 <configuration>
@@ -71,3 +72,6 @@ These softwares should be prepared to install Hadoop 2.8.0 on window 10 64bit
 </configuration>
 ```
 6. Edit file **C:/Hadoop-2.8.0/etc/hadoop/hadoop-env.cmd** by closing the command line  **"JAVA_HOME=%JAVA_HOME%"** instead of set  **"JAVA_HOME=C:\Java"** (On C:\java this is path to file jdk.18.0)
+
+![java path](https://github.com/MuhammadBilalYar/HADOOP-INSTALLATION-ON-WINDOW-10/blob/master/img/java%20path%20setup.png)
+

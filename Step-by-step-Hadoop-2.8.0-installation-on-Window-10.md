@@ -50,11 +50,11 @@ These softwares should be prepared to install Hadoop 2.8.0 on window 10 64bit
    </property>
    <property>
        <name>dfs.namenode.name.dir</name>
-       <value>C:\hadoop-2.8.0\data\namenode</value>
+       <value>/hadoop-2.8.0/data/namenode</value>
    </property>
    <property>
        <name>dfs.datanode.data.dir</name>
-       <value>C:\hadoop-2.8.0\data\datanode</value>
+       <value>/hadoop-2.8.0/data/datanode</value>
    </property>
 </configuration>
 ```
